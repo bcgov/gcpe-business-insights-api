@@ -2,10 +2,12 @@
 using Gcpe.Hub.BusinessInsights.API.Entities;
 using Gcpe.Hub.BusinessInsights.API.Guards;
 using Gcpe.Hub.BusinessInsights.API.Helpers;
+using Gcpe.Hub.Data.Entity;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using System.Threading.Tasks;
 
 namespace Gcpe.Hub.BusinessInsights.API.Services
@@ -32,7 +34,13 @@ namespace Gcpe.Hub.BusinessInsights.API.Services
             "Minister of State for Sustainable Forestry Innovation",
             "Minister of State for Child Care and Children and Youth with Support Needs",
             "Minister of State for Community Safety and Integrated Services",
-            "Minister of State for Local Governments and Rural Communities"
+            "Minister of State for Housing",
+            "Minister of State for Red Tape Reduction",
+            "Minister of State for Rural Development",
+            "Minister of State for Mining",
+            "Minister of State for Labour",
+            "Minister of State for Emergency Management",
+            "Emergency Management BC"
         };
 
         public HubBusinessInsightsRepository(
